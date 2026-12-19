@@ -1,4 +1,3 @@
-import utils.transport
 import utils.session
 from services.FriendService import FriendService
 from services.TransactionService import TransactionService
